@@ -85,7 +85,7 @@
     "@deck.gl/widgets": "^9.2.3",
     "@emotion/cache": "^11.4.0",
     "@emotion/react": "^11.13.3",
-    "@emotion/styled": "^11.3.0",
+    "@emotion/styled": "^11.14.1",
     "@fontsource/fira-code": "^5.0.18",
     "@fontsource/inter": "^5.0.20",
     "@react-spring/web": "^9.7.5",
